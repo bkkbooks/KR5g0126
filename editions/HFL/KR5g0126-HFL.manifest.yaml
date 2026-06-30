@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR5g0126/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0126/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞真上清開天三圖七星移度經
+  date: '2015-08-29 02:58:18.157798'
+  source:
+    repository: kanripo
+    path: KR5g0126
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0126_000-HFL.yaml, hash: 'sha256:d66fdd37ce1eea779b6f2f26894b25ccbade16cebbc27a5996bed9be6986e38f'}
+  - {seq: 1, filename: KR5g0126_001-HFL.yaml, hash: 'sha256:925cce37c067c384ad8d468d4ed18a94299e5a7c2ae4b3ccb60ce8decbc80e0c'}
+  - {seq: 2, filename: KR5g0126_002-HFL.yaml, hash: 'sha256:9d987c746d1182c53bafb52b711a6079b6b0778dd18d9be96f1217f003d9505d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5g0126_001-HFL.markers.yaml, hash: 'sha256:ad2b38112dbc01a22ca3a79fac99a38cf534813f1383a0e63a39669b59959293'}
+  - {seq: 2, role: markers, filename: assets/KR5g0126_002-HFL.markers.yaml, hash: 'sha256:78c92a42521f6c5b9c373408e3bb3e57dc705012b3fbcee9acf22143689ae9da'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5g0126_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 3706
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5g0126_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 4815
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:5a628bdb954a4ffc21a2dde3cc32636452c51c41267660b52af6006847ffb4b2
