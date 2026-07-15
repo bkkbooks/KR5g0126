@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5g0126/v1
 canonical_location: https://kanripo.org/bkk/KR5g0126/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 洞真上清開天三圖七星移度經
   identifiers:
@@ -33,11 +33,11 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR5g0126_000.yaml, hash: 'sha256:a3b7e26242bc22b03c7d6e95786fdc384ac68a3f08e3b7cdc33b6b69921dee31'}
-  - {seq: 1, filename: KR5g0126_001.yaml, hash: 'sha256:5db7a161df72610646c965527e48396ef187be5e98c9485ee55135532c4cce56'}
-  - {seq: 2, filename: KR5g0126_002.yaml, hash: 'sha256:246dff1d6f7287632d8beef3a33cc22eb6720dfe7e7c63eceb685dbc5b72c619'}
+  - {seq: 1, filename: KR5g0126_001.yaml, hash: 'sha256:39b012d94d075c2bf51b2072d0feca7b8957a68a982eeedff75f3bb81e172236'}
+  - {seq: 2, filename: KR5g0126_002.yaml, hash: 'sha256:143dfba27c8ac7bf820e3910d621848de03a1b30f588787e97510a9cec0974b9'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5g0126_001.markers.yaml, hash: 'sha256:1e8a53c858fdbe256c7bc3869692fb8bd79764b10bd01c72329c0a2490478be0'}
-  - {seq: 2, role: markers, filename: assets/KR5g0126_002.markers.yaml, hash: 'sha256:ca429f7499c3049adb5ccaaf8444965a5f22fb31ac817598097e37c8cc7a4894'}
+  - {seq: 1, role: markers, filename: assets/KR5g0126_001.markers.yaml, hash: 'sha256:eac9a930d2b5abf7898bed32a75e7a97032d637e17d6e5337682f0a821459637'}
+  - {seq: 2, role: markers, filename: assets/KR5g0126_002.markers.yaml, hash: 'sha256:592ba1ff4d30a33c86d2f5e99e2df76c856eb75dca30949cec7b4928d7c07256'}
 table_of_contents:
 - ref:
     seq: 1
@@ -59,4 +59,7 @@ table_of_contents:
   label: juan 002
   type: section
   level: 1
-hash: sha256:a0903d6351be4761d9dddb31aa35ac176f0b450d2f10eb9a4812d858eef22b96
+hash: sha256:e066b819cea9bfdd22a60731d2293e407fbf8a1ae4b57c5094204321551e60fd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
