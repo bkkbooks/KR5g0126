@@ -28,7 +28,7 @@ assets:
   - {seq: 2, filename: KR5g0126_002-HFL.yaml, hash: 'sha256:9d987c746d1182c53bafb52b711a6079b6b0778dd18d9be96f1217f003d9505d'}
   markers:
   - {seq: 1, role: markers, filename: assets/KR5g0126_001-HFL.markers.yaml, hash: 'sha256:ad2b38112dbc01a22ca3a79fac99a38cf534813f1383a0e63a39669b59959293'}
-  - {seq: 2, role: markers, filename: assets/KR5g0126_002-HFL.markers.yaml, hash: 'sha256:78c92a42521f6c5b9c373408e3bb3e57dc705012b3fbcee9acf22143689ae9da'}
+  - {seq: 2, role: markers, filename: assets/KR5g0126_002-HFL.markers.yaml, hash: 'sha256:9619c2c3478754907acaa5258f2671acc8ac092a9346b90c35561bb2c69c121a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -50,4 +50,4 @@ table_of_contents:
   label: juan 002
   type: section
   level: 1
-hash: sha256:5a628bdb954a4ffc21a2dde3cc32636452c51c41267660b52af6006847ffb4b2
+hash: sha256:3ef6f86c77f1725001e84310053c90c47a7dc2655cf7a160e3075eb576e39288
